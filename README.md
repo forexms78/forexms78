@@ -32,5 +32,4 @@ AI를 실제 업무에 붙여 운영하고, 틀린 답을 찾아 숫자로 확�
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
 ---
-![Quizmon Rating](https://img.shields.io/endpoint?url=https://quizmon-two.vercel.app/api/badge/88147701-4574-4b1f-b316-5017e2ecfe93)
 [bellboy.tistory.com](https://bellboy.tistory.com)
